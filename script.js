@@ -40,7 +40,7 @@
       siteNav.classList.toggle('is-open', isOpen);
       siteNav.setAttribute('aria-hidden', String(!isOpen));
       navToggle.setAttribute('aria-expanded', String(isOpen));
-      siteNav.style.transform = isOpen ? 'translateY(0)' : 'translateY(-130%)';
+      siteNav.style.transform = isOpen ? 'translateY(0)' : 'translateY(-12px)';
       siteNav.style.opacity = isOpen ? '1' : '0';
       siteNav.style.pointerEvents = isOpen ? 'auto' : 'none';
     };
